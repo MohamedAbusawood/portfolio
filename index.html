@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Abusawood A | Zoho Developer & Automation Specialist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { 400: '#38bdf8', 500: '#0ea5e9', 600: '#0284c7' },
+            accent: { 400: '#2dd4bf', 500: '#14b8a6' }
+          },
+          fontFamily: { sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+
+  <!-- Sticky Navbar -->
+  <header class="no-print sticky top-0 z-50 glass bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="text-xl font-extrabold tracking-tight">MA<span class="text-brand-500">.</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-brand-500 transition">About</a>
+        <a href="#skills" class="hover:text-brand-500 transition">Skills</a>
+        <a href="#experience" class="hover:text-brand-500 transition">Experience</a>
+        <a href="#projects" class="hover:text-brand-500 transition">Projects</a>
+        <a href="#gallery" class="hover:text-brand-500 transition">Moments</a>
+        <a href="#education" class="hover:text-brand-500 transition">Education</a>
+        <a href="#contact" class="hover:text-brand-500 transition">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a id="navGithub" href="https://github.com/mohamedabusawood" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-800 flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-900 transition">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <button id="themeToggle" aria-label="Toggle theme" class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-800 flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-900 transition">
+          <i id="themeIcon" class="fa-solid fa-sun text-amber-400"></i>
+        </button>
+        <button id="mobileMenuBtn" aria-label="Toggle menu" class="md:hidden w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-800 flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-900 transition">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#about" class="block py-1.5 hover:text-brand-500">About</a>
+      <a href="#skills" class="block py-1.5 hover:text-brand-500">Skills</a>
+      <a href="#experience" class="block py-1.5 hover:text-brand-500">Experience</a>
+      <a href="#projects" class="block py-1.5 hover:text-brand-500">Projects</a>
+      <a href="#gallery" class="block py-1.5 hover:text-brand-500">Moments</a>
+      <a href="#education" class="block py-1.5 hover:text-brand-500">Education</a>
+      <a href="#contact" class="block py-1.5 hover:text-brand-500">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-8 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-600 dark:text-brand-400 border border-brand-500/20">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Chennai, India • <span class="exp-text">Calculating...</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+          Mohamed <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-accent-400">Abusawood A</span>
+        </h1>
+
+        <p class="text-lg sm:text-xl font-medium text-slate-600 dark:text-slate-300">
+          Zoho Developer | Deluge | API Integration & Workflow Automation
+        </p>
+
+        <p class="text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+          BCA graduate and software developer with hands-on Zoho implementation experience since March 2025. Builds custom applications, Deluge functions, workflow automation, cross-platform integrations, reporting, and production support. Recognized with the <strong class="text-slate-900 dark:text-white">Prevention Champion Award</strong>.
+        </p>
+
+        <div class="no-print flex flex-wrap gap-3 pt-2">
+          <a href="#projects" class="px-5 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm shadow-lg shadow-brand-500/20 transition">View Projects</a>
+          <a id="heroGithub" href="https://github.com/mohamedabusawood" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 font-semibold text-sm inline-flex items-center gap-2 transition hover:opacity-90">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          <a href="#contact" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-500 font-semibold text-sm transition">Contact Me</a>
+          <button onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 hover:bg-slate-300/70 dark:hover:bg-slate-700 font-semibold text-sm transition inline-flex items-center gap-2">
+            <i class="fa-solid fa-print"></i> Save PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Profile Photo Card -->
+      <div class="lg:col-span-4 space-y-4">
+        <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl">
+          <img src="1791306209835.jpg" alt="Mohamed Abusawood A" class="w-full aspect-square object-cover object-top rounded-xl" />
+          <div class="pt-4 flex items-center justify-between gap-2">
+            <div>
+              <p class="font-bold text-sm">Rays and Reach</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Software Developer • Mar 2025 – Present</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-400/15 text-amber-500">
+              <i class="fa-solid fa-trophy mr-1"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Auto-Calculated Stats -->
+  <section id="about" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+      <div class="max-w-3xl space-y-3">
+        <h2 class="text-2xl sm:text-3xl font-bold">About Me</h2>
+        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+          BCA graduate and software developer specializing in Zoho Creator, CRM, Books, Projects, Analytics, Cliq, Desk, Sprints, and Zoho DAP. Experienced in REST APIs, webhooks, OAuth, Postman, n8n, SQL/COQL reconciliation, SOP documentation, and proactive monitoring.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <p class="text-xl sm:text-2xl font-extrabold text-brand-500 exp-text">...</p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Auto Experience (<span class="exp-months">...</span>)</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <p class="text-2xl sm:text-3xl font-extrabold text-accent-500">9</p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Zoho Apps Worked On</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <p class="text-2xl sm:text-3xl font-extrabold text-brand-500">8</p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Featured Projects</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">1x</p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Prevention Champion Award</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+      <h2 class="text-2xl sm:text-3xl font-bold">Technical Skills</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+          <h3 class="font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-layer-group text-brand-500"></i> Zoho Ecosystem</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Creator</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho CRM</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Books</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Projects</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Analytics</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Cliq</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Desk</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho Sprints</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">Zoho DAP</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+          <h3 class="font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-code text-accent-500"></i> Development & Automation</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">Deluge</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">SQL & COQL</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">Custom Functions</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">Blueprints & Workflows</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">Schedulers & Validations</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">Data Migration</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-accent-500/10 text-accent-500">Reports & Dashboards</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+          <h3 class="font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-plug text-brand-500"></i> Integrations & Tools</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">REST APIs</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">Webhooks</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">OAuth & JSON</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">Postman</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">n8n</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">Gupshup WhatsApp API</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">Netcore</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">TagMango</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">Zoom API</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+          <h3 class="font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-globe text-accent-500"></i> Web & Version Control</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">HTML & CSS</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">JavaScript (Fundamentals)</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">Git & GitHub</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800">SOPs & Test Cases</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+      <h2 class="text-2xl sm:text-3xl font-bold">Professional Experience</h2>
+      <div class="relative pl-6 border-l-2 border-brand-500/40">
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-slate-50 dark:border-slate-950"></span>
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-bold">Software Developer</h3>
+              <p class="text-brand-500 font-medium text-sm">Rays and Reach • Chennai</p>
+            </div>
+            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 w-fit">
+              Mar 2025 – Present (<span class="exp-text">...</span>)
+            </span>
+          </div>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li>Develop and maintain Zoho Creator applications, CRM and Books workflows, project blueprints, cross-app functions, and automated business processes.</li>
+            <li>Integrate Zoho and third-party platforms using REST APIs, webhooks, and OAuth; test payloads in Postman and troubleshoot integration failures.</li>
+            <li>Analyze requirements, build reports, support data imports and migrations, investigate production issues, prepare SOPs and test cases, and support Zoho DAP onboarding.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <h2 class="text-2xl sm:text-3xl font-bold">Selected Projects</h2>
+        <div class="no-print flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-500 text-white">All</button>
+          <button data-filter="automation" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 hover:bg-brand-500 hover:text-white transition">Automation & Monitoring</button>
+          <button data-filter="creator-crm" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 hover:bg-brand-500 hover:text-white transition">Creator & CRM</button>
+          <button data-filter="projects-books" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 hover:bg-brand-500 hover:text-white transition">Projects & Books</button>
+        </div>
+      </div>
+      <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Event & Award Moments -->
+  <section id="gallery" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">Events, Certificate & Recognition</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Zoho Developers Day, Creator Bootcamp certificate, and Prevention Champion Award moments.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <figure class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <img src="ChatGPT Image Aug 23, 2026, 08_58_44 AM.png" alt="Zoho Developers Day 2026" class="w-full h-64 object-cover object-top" />
+          <figcaption class="p-4 text-sm font-semibold">Zoho Developers Day 2026</figcaption>
+        </figure>
+        <figure class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <img src="1787457922458.jpg" alt="Zoho Creator Developer Bootcamp Certificate" class="w-full h-64 object-cover object-top" />
+          <figcaption class="p-4 text-sm font-semibold">Creator Bootcamp Certificate</figcaption>
+        </figure>
+        <figure class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <img src="ChatGPT Image Aug 3, 2026, 11_29_34 PM.png" alt="Prevention Champion Award Presentation" class="w-full h-64 object-cover object-top" />
+          <figcaption class="p-4 text-sm font-semibold">Award Presentation</figcaption>
+        </figure>
+        <figure class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <img src="ChatGPT Image Aug 3, 2026, 11_24_33 PM.png" alt="Prevention Champion Award Trophy" class="w-full h-64 object-cover" />
+          <figcaption class="p-4 text-sm font-semibold">Rays and Reach Trophy(Prevention Champion Award)</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Awards -->
+  <section id="education" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-8">
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold">Education</h2>
+        <div class="space-y-3">
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="font-bold">Bachelor of Computer Applications (BCA)</p>
+            <p class="text-sm text-brand-500">SASTRA Deemed University, Kumbakonam</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">2024 • 60% </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="font-bold">Higher Secondary (12th)</p>
+            <p class="text-sm text-slate-600 dark:text-slate-400">Tamil Nadu State Board • 2021 • 82.32%</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="font-bold">Secondary School (10th)</p>
+            <p class="text-sm text-slate-600 dark:text-slate-400">Tamil Nadu State Board • 2019 • 71.80%</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold">Awards & Training</h2>
+        <div class="space-y-3">
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-amber-400/40">
+            <p class="font-bold flex items-center gap-2"><i class="fa-solid fa-award text-amber-400"></i> Prevention Champion Award</p>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Rays and Reach — Automated cross-platform monitoring and proactive issue prevention.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="font-bold">Zoho Creator Developer Bootcamp</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Zoho Developers Day (22 Aug 2026) • ID: MUXABAIJDSL8E</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="font-bold">SQL and Relational Databases 101 • TCS iON Career Edge</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Jul 2024 • Languages: Tamil, English</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-6">
+      <h2 class="text-2xl sm:text-3xl font-bold">Get In Touch</h2>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="mailto:mohamedabusawood@gmail.com" class="px-5 py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm inline-flex items-center gap-2 transition">
+          <i class="fa-solid fa-envelope"></i> mohamedabusawood@gmail.com
+        </a>
+        <a href="tel:+918610290751" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-500 font-semibold text-sm inline-flex items-center gap-2 transition">
+          <i class="fa-solid fa-phone"></i> +91 8610290751
+        </a>
+        <a href="https://www.linkedin.com/in/mohamedabusawood10903webdeveloper/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-[#0A66C2] text-white font-semibold text-sm inline-flex items-center gap-2 transition">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a id="contactGithub" href="https://github.com/mohamedabusawood" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900 text-white font-semibold text-sm inline-flex items-center gap-2 transition">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-6 border-t border-slate-200/70 dark:border-slate-800/70 text-center text-xs text-slate-500 dark:text-slate-400">
+    © <span id="yearNow"></span> Mohamed Abusawood A.
+  </footer>
+
+  <!-- Modal -->
+  <div id="projectModal" class="no-print fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-6 space-y-4 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modalCategory" class="text-xs font-semibold uppercase tracking-wider text-brand-500"></span>
+          <h3 id="modalTitle" class="text-xl font-bold mt-1"></h3>
+        </div>
+        <button id="closeModal" class="w-8 h-8 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="modalTech" class="flex flex-wrap gap-1.5"></div>
+      <p id="modalSummary" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+      <ul id="modalHighlights" class="list-disc pl-5 space-y-1.5 text-sm text-slate-600 dark:text-slate-400"></ul>
+    </div>
+  </div>
+
+  <script>
+    const GITHUB_URL = 'https://github.com/mohamedabusawood'; // Update to your exact GitHub profile URL
+    const START_DATE = new Date(2025, 2, 1); // March 1, 2025
+
+    function updateExperience() {
+      const now = new Date();
+      let years = now.getFullYear() - START_DATE.getFullYear();
+      let months = now.getMonth() - START_DATE.getMonth();
+      if (now.getDate() < START_DATE.getDate()) months--;
+      if (months < 0) { years--; months += 12; }
+
+      const totalMonths = Math.max(0, (now.getFullYear() - START_DATE.getFullYear()) * 12 + (now.getMonth() - START_DATE.getMonth()) + (now.getDate() >= START_DATE.getDate() ? 0 : -1));
+      const parts = [];
+      if (years > 0) parts.push(`${years} yr${years > 1 ? 's' : ''}`);
+      if (months > 0) parts.push(`${months} mo${months > 1 ? 's' : ''}`);
+      const label = parts.join(' ') || '< 1 mo';
+
+      document.querySelectorAll('.exp-text').forEach(el => el.textContent = label);
+      document.querySelectorAll('.exp-months').forEach(el => el.textContent = `${totalMonths} mos`);
+      document.getElementById('yearNow').textContent = now.getFullYear();
+    }
+
+    ['navGithub', 'heroGithub', 'contactGithub'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.href = GITHUB_URL;
+    });
+
+    const projects = [
+      {
+        title: "Multi-System Timesheet Automation",
+        category: "automation",
+        categoryLabel: "Automation & Bots",
+        tech: ["Zoho Cliq", "Creator", "Desk", "Sprints", "Deluge"],
+        summary: "Built a Zoho Cliq slash command with dynamic suggestions so users could select projects and log time directly from a channel.",
+        highlights: [
+          "Implemented and tested four time logging workflows across Desk, Sprints, and Task Tracker.",
+          "Included combined entries, duration validation, and daily totals."
+        ]
+      },
+      {
+        title: "Cross-Platform Monitoring & Alerting",
+        category: "automation",
+        categoryLabel: "Award-Winning • Automation",
+        tech: ["Zoho Analytics", "Creator", "Books", "CRM", "n8n", "Cliq"],
+        summary: "SQL reconciliation checks and scheduled bot alerts detecting missing invoices, duplicates, order mismatches, and integration gaps.",
+        highlights: [
+          "Used Zoho Analytics Query Tables and Pivot Tables grouped by source, date, and cause.",
+          "Recognized with the Prevention Champion Award at Rays and Reach."
+        ]
+      },
+      {
+        title: "Freight Forwarding Workflow Automation",
+        category: "projects-books",
+        categoryLabel: "Zoho Projects",
+        tech: ["Zoho Projects", "Deluge"],
+        summary: "Configured and audited shipment and container layouts and task blueprints for FCL and LCL imports and exports.",
+        highlights: [
+          "Supported shipment and container data synchronization and automated reference numbering.",
+          "Built custom modules, workflow documentation, and operational dashboards."
+        ]
+      },
+      {
+        title: "Event Management & CRM Integration",
+        category: "creator-crm",
+        categoryLabel: "Zoho Creator & CRM",
+        tech: ["Zoho Creator", "CRM", "Deluge", "TagMango", "Gupshup", "Netcore", "Zoom"],
+        summary: "Enhanced payment webhook processing, booking creation, GST calculation, and receipt/invoice generation.",
+        highlights: [
+          "Automated Contact and Deal synchronization plus WhatsApp notifications.",
+          "Integrated Netcore activity sync and Zoom attendance workflows."
+        ]
+      },
+      {
+        title: "Skill Assessment & Batch Tracking",
+        category: "creator-crm",
+        categoryLabel: "Zoho Creator & CRM",
+        tech: ["Zoho Creator", "Deluge"],
+        summary: "Supported a skill-assessment platform for training batches, training partners, assessment agencies, evidence submissions, and invoicing.",
+        highlights: [
+          "Developed custom views and Deluge logic for trainer engagement visibility.",
+          "Validated master data and resolved batch-related production issues."
+        ]
+      },
+      {
+        title: "Zoho Books Automation",
+        category: "projects-books",
+        categoryLabel: "Zoho Books",
+        tech: ["Zoho Books", "Deluge", "REST API"],
+        summary: "Workflows for GST data validation, minimum order quantity (MOQ) checks, automated alerts, invoice custom-field updates, and PDF templates.",
+        highlights: [
+          "Automated API-driven custom field updates and GST validation alerts.",
+          "Customized PDF invoice templates."
+        ]
+      },
+      {
+        title: "CRM Data Migration & Automation",
+        category: "creator-crm",
+        categoryLabel: "Zoho Creator & CRM",
+        tech: ["Zoho CRM", "Analytics", "Deluge"],
+        summary: "Supported data imports, lead association corrections, custom functions, and workflow automation.",
+        highlights: [
+          "Reviewed record counts and verified migration results."
+        ]
+      },
+      {
+        title: "Automated Keyword Extraction",
+        category: "automation",
+        categoryLabel: "Academic Web App",
+        tech: ["Web Application"],
+        summary: "Study-aid web application that extracts key terms from passages and presents simplified explanations.",
+        highlights: [
+          "Built to simplify technical/academic reading for students."
+        ]
+      }
+    ];
+
+    const grid = document.getElementById('projectsGrid');
+    const modal = document.getElementById('projectModal');
+
+    function renderProjects(filter = 'all') {
+      const list = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+      grid.innerHTML = list.map((p, i) => `
+        <div data-idx="${i}" class="proj-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition cursor-pointer flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold text-brand-500">${p.categoryLabel}</span>
+            <h3 class="font-bold text-lg leading-snug">${p.title}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400">${p.summary}</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            ${p.tech.map(t => `<span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800">${t}</span>`).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      grid.querySelectorAll('.proj-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const p = list[Number(card.dataset.idx)];
+          document.getElementById('modalCategory').textContent = p.categoryLabel;
+          document.getElementById('modalTitle').textContent = p.title;
+          document.getElementById('modalSummary').textContent = p.summary;
+          document.getElementById('modalTech').innerHTML = p.tech.map(t => `<span class="px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/10 text-brand-600 dark:text-brand-400">${t}</span>`).join('');
+          document.getElementById('modalHighlights').innerHTML = p.highlights.map(h => `<li>${h}</li>`).join('');
+          modal.classList.remove('hidden');
+        });
+      });
+    }
+
+    document.getElementById('closeModal').addEventListener('click', () => modal.classList.add('hidden'));
+    modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800 hover:bg-brand-500 hover:text-white transition');
+        btn.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-500 text-white';
+        renderProjects(btn.dataset.filter);
+      });
+    });
+
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      document.getElementById('themeIcon').className = isDark ? 'fa-solid fa-sun text-amber-400' : 'fa-solid fa-moon text-slate-700';
+    });
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    updateExperience();
+    renderProjects();
+  </script>
+</body>
+</html>
